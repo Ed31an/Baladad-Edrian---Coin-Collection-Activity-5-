@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: b188016ee5222034d8ecac15d95a7bd9
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - missionText: {instanceID: 0}
+  - coinText: {instanceID: 0}
+  - timerText: {instanceID: 0}
+  - victoryPanel: {instanceID: 0}
+  - gameOverPanel: {instanceID: 0}
+  - shinePrefab: {fileID: 6018932069684078875, guid: a6181524881748f40afc456585b4c28b, type: 3}
+  - collectionSound: {fileID: 8300000, guid: 399c90fa1540a164cbb5f1ec6c37d4c1, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
